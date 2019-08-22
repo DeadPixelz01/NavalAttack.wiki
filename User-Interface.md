@@ -15,7 +15,7 @@ The main menu will be what the game opens up to. It will consist of:
 * Help
 * Exit
 
-![](https://imgur.com/LPBd1es)
+![](https://i.imgur.com/LPBd1es.png)
 
 ### Loading menu
 To provide users feedback and keep the game from immediately launching, a loading menu with "press enter to play" holding users back form immediately starting the game should appear.
