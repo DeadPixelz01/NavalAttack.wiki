@@ -22,8 +22,10 @@ To provide users feedback and keep the game from immediately launching, a loadin
 
 ### Placing ship interface:
 When a game is started, users will be asked to place their battleships, consisting of a carrier (5 long), battleship (4 long), destroyer (3 long), submarine (3 long) and patrol boat (2 long).
-The interface must allow users to turn the ships vertical and horizontal.
+The interface must allow users to turn the ships vertical and horizontal. Users should not be given a time limit to do this
 * CLICKABLE PLAYER GAMEBOARD
+* Instruction text: "Place your (carrier/battleship/etc)"
+* Help Button
 
 ### Bombing interface:
 The user is required to bomb a square on their opponent's side of the board. they do this by clicking the enemy board.
