@@ -1,19 +1,20 @@
 # Introduction:
-The game is going to have a number of different screens with
+The game is going to have a number of different screens with interactive clickable buttons.
 
 
-
-## Main menu:
+## Structure
+### Main menu:
 * Play
+    * Single-Player
+    * Hot-Seat
 * Options
 * Help
 * Exit
 
+### Placing ship interface:
 
 
-## Placing ship interface:
+### Bombing interface:
 
 
-## Bombing interface:
-
-
+## Design
