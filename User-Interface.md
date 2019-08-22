@@ -3,7 +3,7 @@ The game is going to have a number of different screens with interactive clickab
 
 ***
 
-## Structure
+## Menues
 ### Intro/Splash Screen:
 A single visual image that acts as a loading menu.
 
@@ -22,11 +22,12 @@ The main menu will be what the game opens up to. It will consist of:
     * text colour { }
     * difficulty (easy) (normal) (hard)
     * Save
-    * Cancel
+    * Cancel\
+* High Score
 * Help
 * Exit
 
-![](https://i.imgur.com/LPBd1es.png)
+![](https://i.imgur.com/NRQh9rF.png)
 
 #### Options Menu:
 The options menu should include 
@@ -45,6 +46,9 @@ The options menu should include
 ### Loading menu:
 To provide users feedback and keep the game from immediately launching, a loading menu with "press enter to play" holding users back form immediately starting the game should appear.
 
+***
+
+## Game Menues
 ### Placing ship interface:
 When a game is started, users will be asked to place their battleships, consisting of a carrier (5 long), battleship (4 long), destroyer (3 long), submarine (3 long) and patrol boat (2 long).
 The interface must allow users to turn the ships vertical and horizontal. Users should not be given a time limit to do this
@@ -72,4 +76,9 @@ This screen needs to blend between the players, updating the secondary player wh
 * Text with "Player #'s Turn"
 * Text with "Press enter to begin turn"
 
-## Summary
+***
+
+## Closing Menues
+### High-Score
+
+### Credits
