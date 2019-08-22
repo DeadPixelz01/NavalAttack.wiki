@@ -30,7 +30,7 @@ The main menu will be what the game opens up to. It will consist of:
 ![](https://i.imgur.com/NRQh9rF.png)
 
 #### Options Menu:
-The options menu should include 
+The options menu should include:
 
 * title banner
 * background image setting
@@ -42,6 +42,13 @@ The options menu should include
 ![](https://i.imgur.com/4LqV8iN.png)
 
 #### Play menu
+the play menu serves mainly to declutter the main menu. it directs people who wish to play to select to play single-player against an ai, or 2-player via hot-seat.
+
+* Single-Player
+* Hot-Seat Multi-Player
+* Back
+
+![](https://i.imgur.com/JLbr0Y4.png)
 
 ### Loading menu:
 To provide users feedback and keep the game from immediately launching, a loading menu with "press enter to play" holding users back form immediately starting the game should appear.
@@ -80,5 +87,10 @@ This screen needs to blend between the players, updating the secondary player wh
 
 ## Closing Menues
 ### High-Score
+A title stating that youre on the high-score menu. A scoreboard retrieved from saved data. 
+
+* title text
+* score board
 
 ### Credits
+
