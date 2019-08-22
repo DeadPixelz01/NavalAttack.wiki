@@ -2,7 +2,8 @@
 Below is a short list of assets Naval Attack uses:
 
 ### Video assets:
-*
+* ShipSink.mp4
+* GameOver.mp4
  
 ### Picture assets:
 * MainMenu.png
