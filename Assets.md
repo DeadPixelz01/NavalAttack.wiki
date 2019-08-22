@@ -11,7 +11,6 @@ Below is a short list of assets Naval Attack uses:
 * QuitBtn.png
 * Hit.png
 * Miss.png
-* 
 
 ### Audio assets:
 * MainTheme.mp3
