@@ -32,7 +32,7 @@ The interface must allow users to turn the ships vertical and horizontal.
 * Help button
 
 ### Hot-Seat Between-Players screen:
-this screen needs to show what just happened, and tell the player to 
+This screen needs to show what just happened, who's turn it is now, and the instruction "press enter to begin your turn".
 * 
 *
 
