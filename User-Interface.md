@@ -76,6 +76,8 @@ The help button should pause the timer.
 * Switch Board
 * Help button
 
+![](blob:https://imgur.com/f2f68823-33c6-4131-abd0-26ac39cf87b0)
+
 ### Hot-Seat Between-Players screen:
 This screen needs to blend between the players, updating the secondary player what has taken place, but not showing any critical information.
 
