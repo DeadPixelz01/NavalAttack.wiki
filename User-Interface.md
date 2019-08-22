@@ -1,5 +1,5 @@
-# Introduction:
-The game is going to have a number of different screens with interactive clickable buttons. The game opens up to main menu. Playing the game 
+# User Interface:
+The game is going to have a number of different screens with interactive clickable buttons. The game opens up to main menu. There will be a number of submenu's
 
 ***
 
@@ -9,9 +9,11 @@ The main menu will be what the game opens up to. It will consist of:
 
 * Play
     * Single-Player
-    * Hot-Seat
+    * Hot-Seat Multi-Player
 * Options
-    * etc
+    * background image < >
+    * text colour < >
+    * difficulty <easy> <normal> <hard>
 * Help
 * Exit
 
@@ -23,12 +25,17 @@ To provide users feedback and keep the game from immediately launching, a loadin
 ### Placing ship interface:
 When a game is started, users will be asked to place their battleships, consisting of a carrier (5 long), battleship (4 long), destroyer (3 long), submarine (3 long) and patrol boat (2 long).
 The interface must allow users to turn the ships vertical and horizontal. Users should not be given a time limit to do this
+
 * CLICKABLE PLAYER GAMEBOARD
 * Instruction text: "Place your (carrier/battleship/etc)"
 * Help Button
 
 ### Bombing interface:
 The user is required to bomb a square on their opponent's side of the board. they do this by clicking the enemy board.
+The user should also be able to view their own game board and see where has been bombed.
+The user must complete this within the 30sec(?) timer.
+The help button should pause the timer.
+
 * CLICKABLE ENEMY GAMEBOARD
 * PLAYER GAMEBOARD
 * Timer (30sec countdown?)
@@ -36,12 +43,10 @@ The user is required to bomb a square on their opponent's side of the board. the
 * Help button
 
 ### Hot-Seat Between-Players screen:
-This screen needs to show what just happened, who's turn it is now, and the instruction "press enter to begin your turn".
+This screen needs to blend between the players, updating the secondary player what has taken place, but not showing any critical information.
+
 * "Hit" or "Miss" text with circle around where was clicked AND text stating where on the grid eg "D4"
 * Text with "Player #'s Turn"
 * Text with "Press enter to begin turn"
 
-
-***
-
-## Design
+## Summary
