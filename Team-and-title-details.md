@@ -1,4 +1,3 @@
-# Team and title details
 The following page list who is currently working on the project and their roles/contributions.
 ## Team members and roles
 * [Alex](github.com/DeadPixelz01) - Team leader/Team and title details/Overview of gameplay/Assets
