@@ -7,11 +7,15 @@ Please use the following pages to learn more about how Naval Attack works:
 * [Charlie](https://github.com/slurpswetnoodle) - Gameplay
 * [Jordan](https://github.com/JH-Swin) - User interface
 * [Nick](https://github.com/nicholasmhicks) - Game screens and flow
+
 ## 2. Overview of the gameplay
 Similar to the classic board game Battleship, NavalAttack is a turn base strategy type guessing game made for two players.
 The locations of the player's battleships are concealed, therefore each player alternates turns and takes a 'shot in the dark' with the hopes to finally sink all of the opposing player's battleships.
+
 ## 3. Game screens and flow
+
 ## 4. User interface
+
 ## 5. Gameplay
 ### Players:
 2 players.
@@ -33,4 +37,24 @@ Each player will have an amount of red and white pegs which they will use to mar
 * When a player is shot at, they mark the horizontal board with a peg in the coordinates specified. (Either red or white)
 * Players must announce when one of their ships sink.
 * Once all of a player's ships have sunk, the game ends.
+
 ## 6. Assets
+Below is a short list of assets Naval Attack uses:
+
+### Video assets:
+* ShipSink.mp4
+* GameOver.mp4
+ 
+### Picture assets:
+* MainMenu.png
+* PlayBtn.png
+* QuitBtn.png
+* Hit.png
+* Miss.png
+
+### Audio assets:
+* MainTheme.mp3
+* OpeningTheme.mp3
+* HitShip.mp3
+* MissShip.mp3
+* Timer.mp3
