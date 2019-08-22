@@ -1,5 +1,5 @@
 # User Interface:
-The game is going to have a number of different screens with interactive clickable buttons. The game opens up to main menu. There will be a number of submenu's
+The game is going to have a number of different screens with interactive clickable buttons. The game opens up to main menu. There will be a number of submenues.
 
 ***
 
@@ -18,9 +18,9 @@ The main menu will be what the game opens up to. It will consist of:
     * Single-Player
     * Hot-Seat Multi-Player
 * Options
-    * background image < >
-    * text colour < >
-    * difficulty <easy> <normal> <hard>
+    * background image { }
+    * text colour { }
+    * difficulty (easy) (normal) (hard)
     * Save
     * Cancel
 * Help
@@ -30,6 +30,17 @@ The main menu will be what the game opens up to. It will consist of:
 
 #### Options Menu:
 The options menu should include 
+
+* title banner
+* background image setting
+* text colour setting
+* difficulty (easy) (normal) (hard)
+* save
+* cancel
+
+![](https://i.imgur.com/4LqV8iN.png)
+
+#### Play menu
 
 ### Loading menu:
 To provide users feedback and keep the game from immediately launching, a loading menu with "press enter to play" holding users back form immediately starting the game should appear.
