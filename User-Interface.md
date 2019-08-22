@@ -11,7 +11,7 @@ The main menu will be what the game opens up to. It will consist of:
     * Single-Player
     * Hot-Seat
 * Options
-    * 
+*  * etc
 * Help
 * Exit
 
