@@ -4,6 +4,13 @@ The game is going to have a number of different screens with interactive clickab
 ***
 
 ## Structure
+### Intro/Splash Screen:
+A single visual image that acts as a loading menu.
+
+* background image asset
+* loading bar
+* "press enter to continue" text
+
 ### Main menu:
 The main menu will be what the game opens up to. It will consist of:
 
@@ -14,12 +21,17 @@ The main menu will be what the game opens up to. It will consist of:
     * background image < >
     * text colour < >
     * difficulty <easy> <normal> <hard>
+    * Save
+    * Cancel
 * Help
 * Exit
 
 ![](https://i.imgur.com/LPBd1es.png)
 
-### Loading menu
+#### Options Menu:
+The options menu should include 
+
+### Loading menu:
 To provide users feedback and keep the game from immediately launching, a loading menu with "press enter to play" holding users back form immediately starting the game should appear.
 
 ### Placing ship interface:
