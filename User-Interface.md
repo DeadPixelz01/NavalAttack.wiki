@@ -1,16 +1,19 @@
-Introduction:
+# Introduction:
 The game is going to have a number of different screens with
 
 
 
-Main menu:
-* Play Game
-* Hot Seat
-* 
+## Main menu:
+* Play
+* Options
+* Help
+* Exit
 
-Placing ship interface:
 
 
-Bombing interface:
+## Placing ship interface:
+
+
+## Bombing interface:
 
 
