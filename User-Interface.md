@@ -11,7 +11,7 @@ The main menu will be what the game opens up to. It will consist of:
     * Single-Player
     * Hot-Seat
 * Options
-*  * etc
+    * etc
 * Help
 * Exit
 
@@ -29,7 +29,7 @@ The interface must allow users to turn the ships vertical and horizontal.
 The user is required to bomb a square on their opponent's side of the board. they do this by clicking the enemy board.
 * CLICKABLE ENEMY GAMEBOARD
 * PLAYER GAMEBOARD
-* Timer (30sec?)
+* Timer (30sec countdown?)
 * Switch Board
 * Help button
 
