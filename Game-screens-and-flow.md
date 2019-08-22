@@ -1,3 +1,6 @@
+<strong>Flow Diagram</strong><br>
+![Flow Chart](https://i.postimg.cc/pTKNR512/flow-diagram.jpg)
+
 <strong>Main Page</strong><br>
 Upon opening the game screen will load.<br>
 ![Main Page](https://i.postimg.cc/qg9kRH0n/main-page.jpg)<br>
