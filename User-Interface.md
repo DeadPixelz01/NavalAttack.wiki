@@ -23,6 +23,8 @@ A single visual image that acts as a loading menu.
 * loading bar
 * "press enter to continue" text
 
+![](https://i.imgur.com/AwzHiBb.png)
+
 ### Main menu:
 The main menu will be what the game opens up to. It will consist of:
 
