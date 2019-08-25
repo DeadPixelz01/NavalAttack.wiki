@@ -1,5 +1,17 @@
 # User Interface:
 The game is going to have a number of different screens with interactive clickable buttons. The game opens up to main menu. There will be a number of submenues.
+1. Intro/Splash Screen
+2. Main Menu
+    * Options Menu
+    * Play Menu
+3. Loading Menu
+4. Game Menues
+    * Placing Ships
+    * Bombing Other Player
+    * Hot-Seat Switch Players Menu
+5. Closing Menues
+    * High Score
+    * Credits
 
 ***
 
