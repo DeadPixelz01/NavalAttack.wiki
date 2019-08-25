@@ -39,7 +39,7 @@ The main menu will be what the game opens up to. It will consist of:
 * Help
 * Exit
 
-![](https://i.imgur.com/NRQh9rF.png)
+![](https://i.imgur.com/yeClKDf.png)
 
 #### Options Menu:
 The options menu should include:
@@ -51,7 +51,7 @@ The options menu should include:
 * save
 * cancel
 
-![](https://i.imgur.com/4LqV8iN.png)
+![](https://i.imgur.com/w6pFopy.png)
 
 #### Play menu
 the play menu serves mainly to declutter the main menu. it directs people who wish to play to select to play single-player against an ai, or 2-player via hot-seat.
@@ -60,7 +60,7 @@ the play menu serves mainly to declutter the main menu. it directs people who wi
 * Hot-Seat Multi-Player
 * Back
 
-![](https://i.imgur.com/JLbr0Y4.png)
+![](https://i.imgur.com/UYMgKNb.png)
 
 ### Loading menu:
 To provide users feedback and keep the game from immediately launching, a loading menu with "press enter to play" holding users back form immediately starting the game should appear.
@@ -76,6 +76,8 @@ The interface must allow users to turn the ships vertical and horizontal. Users 
 * Instruction text: "Place your (carrier/battleship/etc)"
 * Help Button
 
+![](https://i.imgur.com/Iz4Uszv.png)
+
 ### Bombing interface:
 The user is required to bomb a square on their opponent's side of the board. they do this by clicking the enemy board.
 The user should also be able to view their own game board and see where has been bombed.
@@ -88,7 +90,7 @@ The help button should pause the timer.
 * Switch Board
 * Help button
 
-![](https://i.imgur.com/nzRwa70.png)
+![](https://i.imgur.com/rEy9Cqn.png)
 
 ### Hot-Seat Between-Players screen:
 This screen needs to blend between the players, updating the secondary player what has taken place, but not showing any critical information.
@@ -96,6 +98,8 @@ This screen needs to blend between the players, updating the secondary player wh
 * "Hit" or "Miss" text with circle around where was clicked AND text stating where on the grid eg "D4"
 * Text with "Player #'s Turn"
 * Text with "Press enter to begin turn"
+
+![](https://i.imgur.com/xoIZbAk.png)
 
 ***
 
@@ -106,5 +110,13 @@ A title stating that youre on the high-score menu. A scoreboard retrieved from s
 * title text
 * score board
 
-### Credits
+![](https://i.imgur.com/ztw0vUq.png)
 
+### Credits
+a page stating who worked on the game and the role which they fulfilled. this page must also include a return to main menu button
+
+* Title "credits"
+* names + roles
+* return to main menu
+
+![](https://i.imgur.com/uQT1wkb.png)
