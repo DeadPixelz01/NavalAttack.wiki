@@ -38,105 +38,130 @@ Page detailing function of visual basic files within repo:
 # Src:
     *DeploymentController.vb*
     Controls player's actions during deployment phase
+    Fully Documented.
 ***
 
     *DiscoveryController.vb*
     Handles the battle phase
+    Fully Documented
 ***
 
     *EndingGameController.vb*
     Is responsible for managing the interactions at the end of the game
+    Fully Documented
 ***
 
     *GameController.vb*
     Responsible for controlling the game, managing user input, and displaying the current state of the game.
+    Needs Documentation
 ***
 
     *GameLogic.vb*
     Handles game logic and decision making
+    Fully Documented
 ***
 
     *GameResources.vb*
     Imports resources from resource folder
+    Needs Documentation
 ***
 
     *GameState.vb*
     Represent the state of the Battleships game play. This is used to control the actions and view displayed to the player.
+    Fully Documented
 ***
 
     *HighscoreController.vb*
     Controls displaying and collecting high score data
+    Fully Documented
 ***
 
     *MenuController.vb*
     The menu controller handles the drawing and user interactions from the menus in the game.
+    Fully Documented
 ***
 
     *UtilityFunctions.vb*
     This includes a number of utility methods for drawing and interacting with the Mouse.
-
+    Needs Documentation
 
 ## Model:
     *AIHardPlayer.vb*
     Class which controls an ai battleship that will try to destroy ships with difficulty set to hard
+    Fully Documented
 ***
 
     *AIMediumPlayer.vb*
     Class which controls an ai battleship that will try to destroy ships with difficulty set to medium
+    Needs Documentation
 ***
 
     *AIOption.vb*
     Sets difficulty of ai controller
+    Fully Documented
 ***
 
     *AIPlayer.vb*
     Class which controls an ai battleship that will try to destroy ships
+    Needs Documentation
 ***
 
     *AttackResult.vb*
     Gives the result after a shot has been made
+    Fully Documented
 ***
 
     *BattleShipsGame.vb*
     Adds both players to the game and ensures ships have been placed before starting the game. This class allows players to fire and swap between turns, while checking whether either player has lost their ships.
+    Fully Documented
 ***
 
     *Direction.vb*
     Determines the directions the ships can face
+    Fully Documented
 ***
 
     *ISeaGrid.vb*
     Determines the interface of the sea grid
+    Fully Documented
 ***
 
     *Player.vb*
     Can see player grid and enemy grid, and determines if all ships deployed/destroyed
+    Needs Documentation
 ***
 
     *ResultOfAttack.vb*
     Determines the result of a shot
+    Fully Documented
 ***
 
     *SeaGrid.vb*
     Viewable via sea grid interface
+    Fully Documented
 ***
 
     *SeaGridAdapter.vb*
     Allows the grid to be redrawn in case of ship deployment/destruction
+    Fully Documented
 ***
 
     *Ship.vb*
     Contains details about a ship instance
+    Needs Documentation
 ***
 
     *ShipName.vb*
     Enumeration containing the names of ships in the game
+    Fully Documented
 ***
 
     *Tile.vb*
     Represents a tile on the grid that could be a ship or sea
+    Fully Documented
 ***
 
     *TileView.vb*
     Represents the values that are visible for a tile
+    Fully Documented
 
