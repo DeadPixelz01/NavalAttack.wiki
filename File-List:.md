@@ -128,7 +128,7 @@ Page detailing function of visual basic files within repo:
 
     *Player.vb*
     Can see player grid and enemy grid, and determines if all ships deployed/destroyed
-    Needs Documentation
+    Fully Documented (updated 3:10pm 11/09/2019)
 ***
 
     *ResultOfAttack.vb*
@@ -148,7 +148,7 @@ Page detailing function of visual basic files within repo:
 
     *Ship.vb*
     Contains details about a ship instance
-    Needs Documentation
+    Fully Documented (updated 3:10pm 11/09/2019)
 ***
 
     *ShipName.vb*
