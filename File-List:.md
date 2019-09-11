@@ -53,7 +53,7 @@ Page detailing function of visual basic files within repo:
 
     *GameController.vb*
     Responsible for controlling the game, managing user input, and displaying the current state of the game.
-    Needs Documentation
+    Fully Documented (updated 2:50pm 11/09/2019)
 ***
 
     *GameLogic.vb*
@@ -63,7 +63,7 @@ Page detailing function of visual basic files within repo:
 
     *GameResources.vb*
     Imports resources from resource folder
-    Needs Documentation
+    Fully Documented (updated 2:50pm 11/09/2019)
 ***
 
     *GameState.vb*
@@ -83,7 +83,7 @@ Page detailing function of visual basic files within repo:
 
     *UtilityFunctions.vb*
     This includes a number of utility methods for drawing and interacting with the Mouse.
-    Needs Documentation
+    Fully Documented (updated 2:50pm 11/09/2019)
 
 ## Model:
     *AIHardPlayer.vb*
@@ -93,7 +93,7 @@ Page detailing function of visual basic files within repo:
 
     *AIMediumPlayer.vb*
     Class which controls an ai battleship that will try to destroy ships with difficulty set to medium
-    Needs Documentation
+    Fully Documented (updated 2:50pm 11/09/2019)
 ***
 
     *AIOption.vb*
@@ -103,7 +103,7 @@ Page detailing function of visual basic files within repo:
 
     *AIPlayer.vb*
     Class which controls an ai battleship that will try to destroy ships
-    Needs Documentation
+    Fully Documented (updated 2:50pm 11/09/2019)
 ***
 
     *AttackResult.vb*
